@@ -334,13 +334,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="459.5685338200161" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="459.5685338200161" y="0" width="0.11458387435541226" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="459.68311769437156" y="0" width="0.11378240964900488" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.79690010402055" y="0" width="0.07055731489811902" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="459.86745741891866" y="0" width="0.06848011448217756" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="459.9359375334008" y="0" width="0.059485662604153625" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="459.995423196005" y="0" width="0.004576803994967309" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="459.5678690446623" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="459.5678690446623" y="0" width="0.11458370860747691" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="459.6824527532698" y="0" width="0.11444764453898018" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.79690039780877" y="0" width="0.07055721283550914" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="459.8674576106443" y="0" width="0.06848001542428088" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="459.9359376260686" y="0" width="0.05948557655691692" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="459.9954232026255" y="0" width="0.004576797374526022" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1543,7 +1543,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 24 Dec 2026, 15:04:41 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 24 Dec 2026, 23:13:32 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
